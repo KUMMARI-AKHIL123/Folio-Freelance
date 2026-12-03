@@ -1,0 +1,6 @@
+{
+  "name": "FolioDesk",
+  "description": "Freelancer CRM workspace for managing client relationships, deal pipelines, project milestones, time logs, and invoices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
